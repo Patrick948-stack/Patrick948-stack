@@ -1,55 +1,55 @@
 ### Hi, I'm Patrick Mulikuza
 
-I'm a Mechanical Engineering major at Lehigh University, transferred from Whitman College, where I built a strong foundation in Computer Science, Physics, and Mathematics. I like understanding systems from the ground up, whether that's writing instrumentation software for a physics lab, architecting a full-stack app, or debugging an embedded sensor late at night.
+I'm a Mechanical Engineering major with a Computer Science minor at Lehigh University. I transferred from Whitman College, where I studied Computer Science, Physics, and Mathematics. I learn by building, and I like understanding systems from the ground up, whether that's a robot simulation, an embedded device, or a full-stack app.
 
-I enjoy building full-stack projects, experimenting with AI and LLM integration, and designing interfaces that make technically complex tools genuinely easy to use.
-
-- Major: Mechanical Engineering (Lehigh University), with a background in Computer Science, Physics, and Math from Whitman College, GPA 3.963/4.0
-- Currently: building computer vision and instrumentation software as an undergraduate research assistant in a physics lab
-- Currently learning: React and Next.js production patterns, FastAPI backend architecture, and AI assisted development workflows
-- Goal: keep shipping polished, production quality projects and grow as a full stack engineer
+- Research: communication-constrained multi-robot exploration with Prof. Hsuan-Wei Lee at Lehigh
+- Club: computer vision for an autonomous blimp with Lehigh's Swarm Robotics Club
+- Previously: computer vision and instrumentation software for a physics lab at Whitman College (GPA 3.963/4.0)
+- Interests: robotics and automation, mechatronics, and product design
+- Looking for: engineering internships and research, in Bethlehem, PA or remote
 
 ---
 
-### Featured Projects
+### Robotics, Hardware and Research
 
-**DuckPath** is an AI powered career guidance platform that turns job titles into personalized learning roadmaps. It started as a Streamlit MVP and grew into a production full stack app with a FastAPI backend and a Next.js/TypeScript frontend, including JWT auth, rate limiting, an LLM based skill extraction pipeline, over 85 percent backend and 70 percent frontend test coverage, and a GitHub Actions CI/CD pipeline.
+**[Multi-Robot Exploration](https://github.com/Patrick948-stack/multi-robot-exploration)** is a Python simulation that studies how a robot team's communication network affects how much exploration effort is wasted. The simulator, analysis scripts, and a local dashboard are built, and the code is under review before results are collected.
 
-**Uni Tracker** is a full stack React 19 and TypeScript app for tracking college applications across 5 to 20 schools, with guided checklists, command palette navigation, and real time theming. It uses Zustand and localStorage for backend free state management, backed by a Playwright end to end test suite and automated CI/CD.
+**[Autonomous Blimp](https://github.com/Patrick948-stack/Blimp-Club-Project)** is a Swarm Robotics Club project: a vision-guided blimp running on two ESP32 boards linked over ESP-NOW. I help with the computer vision code.
 
-**Compass** is a Slack based student support agent built with Node.js, Slack Bolt, the Groq API, and Supabase, which helps students ask advising questions, find study partners, and connect with campus resources through AI powered workflows.
+**[Smart Switch Actuator](https://github.com/Patrick948-stack/Smart-Switch-Actuator)** is a device that flips a wall light switch with two servos, without touching the wiring. The control logic works in simulation. The CAD bracket, hardware prototype, and phone control come next.
 
-**ESPI Research Software** is a cross platform Python desktop application built with PyQt5, OpenCV, and PyVISA for a physics research lab, replacing an expensive proprietary LabVIEW workflow with a free, in house alternative compatible with hundreds of camera models.
+**[ESPI Research Software](https://github.com/Patrick948-stack/espi-plate-vibration)** is an open-source Python desktop app that replaces a LabVIEW setup for imaging how instrument plates vibrate. It controls the camera and signal generator and runs full frequency sweeps.
 
-**Tutor Match** is a single page web app connecting students with tutors, featuring a multi role system for students, tutors, and admins, an intelligent tutor auto assignment algorithm, and end to end lifecycle workflows built with vanilla JavaScript.
+**[CS Commons Door Sensor](https://github.com/Patrick948-stack/cs-commons-door-sensor)** is an ESP32-S3 device with ultrasonic detection, audio playback, and Bluetooth Low Energy phone notifications.
 
-**CS Commons Door Sensor** is an embedded security device on an ESP32-S3 with ultrasonic intrusion detection and a Bluetooth Low Energy notification layer.
+### Software
+
+**Prereq** (formerly DuckPath) is a free app that reads real STEM internship postings and turns them into an ordered list of skills to learn, quoting the posting behind each one. Built with Ali Abbaka using Next.js, FastAPI, and PostgreSQL.
+
+**[Compass](https://github.com/Patrick948-stack/compass-slack-agent)** is a Slack agent that helps students ask advising questions, find study partners, and reach campus resources. Built for the Slack Agent Builder Challenge with Slack Bolt, MCP, Groq, and Supabase.
+
+**[Uni Tracker](https://github.com/Patrick948-stack/Uni-App-Tracker)** is a React and TypeScript app for managing college applications, with guided checklists and Playwright end-to-end tests.
+
+**[Tutor Match](https://github.com/Patrick948-stack/tutor-match)** is a JavaScript web app that connects students with tutors and assigns tutors automatically.
 
 ---
 
 ### Technologies and Tools
 
-**Languages:** Python, JavaScript, TypeScript, C/C++, Java, HTML/CSS, Haskell
+**Languages:** Python, C/C++, JavaScript, TypeScript, Java, HTML/CSS, Haskell
 
-**Frontend:** React, Next.js, Tailwind CSS, Zustand, Plotly.js, PyQt5
+**Robotics and Hardware:** ESP32, Arduino, servos, Bluetooth Low Energy, Wokwi, OpenCV, PyVISA (SCPI)
 
-**Backend:** FastAPI, Flask, Node.js, REST APIs, JWT Auth, SQLAlchemy, Alembic
+**Web and Desktop:** React, Next.js, Tailwind CSS, Zustand, FastAPI, Flask, Node.js, SQLAlchemy, PyQt
 
-**Databases:** PostgreSQL, SQLite, Supabase
+**Data:** PostgreSQL, SQLite, Supabase, Plotly, D3
 
-**Testing and DevOps:** pytest, Vitest, Playwright, GitHub Actions CI/CD, Git
+**AI:** Groq API, OpenRouter, LangGraph, MCP
 
-**AI and LLM Integration:** Groq API, OpenRouter, LangGraph, prompt engineering
-
-**Hardware and Instrumentation:** PyVISA (SCPI), Arduino IDE, Bluetooth Low Energy, OpenCV, embedded systems
-
-**Concepts:** Full stack development, computer vision, data visualization, object oriented programming, data structures and algorithms, CI/CD
+**Testing and Deployment:** pytest, Vitest, Playwright, GitHub Actions, Vercel, Render, Neon
 
 ---
 
 ### Let's Connect
 
-GitHub: github.com/Patrick948-stack
-LinkedIn: linkedin.com/in/mulikuzap
-Portfolio: patrick948-stack.github.io/myportfolio
-Email: mulikuzamachumupatrick@g.com
+[LinkedIn](https://www.linkedin.com/in/mulikuzap) | [Portfolio](https://patrick948-stack.github.io/myportfolio) | mulikuzamachumupatrick@gmail.com
