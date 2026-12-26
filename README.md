@@ -1,3 +1,17 @@
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Patrick Mulikuza, Mechanical Engineering major and CS minor at Lehigh University. Animation of three robots mapping an unknown area." />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=14B8A6&center=true&vCenter=true&width=640&height=40&lines=Researching+multi-robot+exploration;Computer+vision+for+an+autonomous+blimp;Building+embedded+devices+on+the+ESP32;Shipping+full-stack+apps+for+students" alt="Researching multi-robot exploration, computer vision for an autonomous blimp, embedded devices on the ESP32, and full-stack apps for students" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mulikuzap"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://patrick948-stack.github.io/myportfolio"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="mailto:mulikuzamachumupatrick@gmail.com"><img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge" alt="Email" /></a>
+</p>
+
 ### Hi, I'm Patrick Mulikuza
 
 I'm a Mechanical Engineering major with a Computer Science minor at Lehigh University. I transferred from Whitman College, where I studied Computer Science, Physics, and Mathematics. I learn by building, and I like understanding systems from the ground up, whether that's a robot simulation, an embedded device, or a full-stack app.
@@ -36,6 +50,10 @@ I'm a Mechanical Engineering major with a Computer Science minor at Lehigh Unive
 
 ### Technologies and Tools
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,java,haskell,arduino,opencv,react,nextjs,tailwind,fastapi,flask,nodejs,postgres,sqlite,supabase,d3,githubactions,vercel&perline=10" alt="Icons of the main tools listed below" />
+</p>
+
 **Languages:** Python, C/C++, JavaScript, TypeScript, Java, HTML/CSS, Haskell
 
 **Robotics and Hardware:** ESP32, Arduino, servos, Bluetooth Low Energy, Wokwi, OpenCV, PyVISA (SCPI)
@@ -47,6 +65,18 @@ I'm a Mechanical Engineering major with a Computer Science minor at Lehigh Unive
 **AI:** Groq API, OpenRouter, LangGraph, MCP
 
 **Testing and Deployment:** pytest, Vitest, Playwright, GitHub Actions, Vercel, Render, Neon
+
+---
+
+### My Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Patrick948-stack/Patrick948-stack/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Patrick948-stack/Patrick948-stack/output/snake.svg" />
+    <img src="https://raw.githubusercontent.com/Patrick948-stack/Patrick948-stack/output/snake.svg" width="100%" alt="Animated snake moving across my GitHub contribution graph" />
+  </picture>
+</p>
 
 ---
 
