@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Patrick Mulikuza, Mechanical Engineering major and CS minor at Lehigh University. Animation of three robots mapping an unknown area." />
+  <img src="assets/banner.svg" width="100%" alt="Patrick Mulikuza, Mechanical Engineering major at Lehigh University, after two years as a CS and Physics major at Whitman College. Animation of three robots mapping an unknown area." />
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ### Hi, I'm Patrick Mulikuza
 
-I'm a Mechanical Engineering major with a Computer Science minor at Lehigh University. I transferred from Whitman College, where I studied Computer Science, Physics, and Mathematics. I learn by building, and I like understanding systems from the ground up, whether that's a robot simulation, an embedded device, or a full-stack app.
+I'm a Mechanical Engineering major at Lehigh University. I transferred from Whitman College, where I spent two years as a Computer Science and Physics major. I learn by building, and I like understanding systems from the ground up, whether that's a robot simulation, an embedded device, or a full-stack app.
 
 - Research: communication-constrained multi-robot exploration with Prof. Hsuan-Wei Lee at Lehigh
 - Club: computer vision for an autonomous blimp with Lehigh's Swarm Robotics Club
