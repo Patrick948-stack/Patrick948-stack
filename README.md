@@ -6,7 +6,7 @@ I'm a Mechanical Engineering major with a Computer Science minor at Lehigh Unive
 - Club: computer vision for an autonomous blimp with Lehigh's Swarm Robotics Club
 - Previously: computer vision and instrumentation software for a physics lab at Whitman College (GPA 3.963/4.0)
 - Interests: robotics and automation, mechatronics, and product design
-- Looking for: engineering internships and research, in Bethlehem, PA or remote
+- Looking for: engineering internships and research.
 
 ---
 
