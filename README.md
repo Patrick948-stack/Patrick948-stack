@@ -22,7 +22,7 @@ I'm a Mechanical Engineering major at Lehigh University. I transferred from Whit
 - **Previously:** computer vision and instrumentation software for a physics lab at Whitman College (GPA 3.963/4.0)
 - **Looking for:** engineering internships and research in robotics, mechatronics and product design
 
-**[Try my projects](#try-my-projects)** · **[Spin a part](#spin-a-part)** · **[Guess what happens](#guess-what-happens)** · **[More projects](#more-projects)** · **[Tools](#technologies-and-tools)** · **[Contact](#lets-connect)**
+**[Try my projects](#try-my-projects)** · **[3D models](#3d-model-playground)** · **[Simulations](#simulation-playground)** · **[More projects](#more-projects)** · **[Tools](#technologies-and-tools)** · **[Contact](#lets-connect)**
 
 ---
 
@@ -61,9 +61,11 @@ Select a picture to open the project and play with it.
 </tr>
 </table>
 
-### Spin a part
+### 3D model playground
 
-This is the *hub* of the pull-up station. It joins the bar to two legs, so every load passes through it. It turns when dragged and zooms with the scroll wheel. The project page explains [how I used AI](https://github.com/Patrick948-stack/telescoping-design-pull-up-bar--dips#why-im-doing-this) to model it.
+**Project: [Folding pull-up and dip station](https://github.com/Patrick948-stack/telescoping-design-pull-up-bar--dips)** · [Open the full 3D model](https://patrick948-stack.github.io/telescoping-design-pull-up-bar--dips/)
+
+This is the *hub* of the station. It joins the bar to two legs, so every load passes through it. It turns when dragged and zooms with the scroll wheel. The project page explains [how I used AI](https://github.com/Patrick948-stack/telescoping-design-pull-up-bar--dips#why-im-doing-this) to model it.
 
 <!-- The numbers in the next block are the 3D model. Scroll past them to keep editing. -->
 
@@ -8864,25 +8866,29 @@ endfacet
 endsolid hub
 ```
 
-### Guess what happens
+### Simulation playground
 
-Both of these are replays from the projects' physics simulations.
+Results from the physics simulations behind two of my projects. Each one opens to a replay.
+
+**Project: [Smart iPad stand](https://github.com/Patrick948-stack/smart-iPad-stand-design)** · [All its simulations](https://github.com/Patrick948-stack/smart-iPad-stand-design#try-to-upset-it)
 
 <details>
-<summary><b>Something knocks the iPad stand hard. Does it fall?</b></summary>
+<summary><b>Knock test:</b> the stand recovers from a 23 degree knock</summary>
 <br>
 
-**No.** The knock turns the screen by 23 degrees, and the stand puts it back.
+The knock turns the screen by 23 degrees, and the stand puts it back.
 
 <img src="assets/ipad-knock.svg" width="100%" alt="Simulation replay. A knock turns the screen by 23 degrees and the stand puts it back">
 
 </details>
 
+**Project: [Self-flying blimp](https://github.com/Patrick948-stack/Blimp-Club-Project)** · [All its simulations](https://github.com/Patrick948-stack/Blimp-Club-Project#try-to-beat-it)
+
 <details>
-<summary><b>The blimp's camera goes dark for two seconds. Does it still find the balloon?</b></summary>
+<summary><b>Camera blackout test:</b> the blimp still reaches the balloon</summary>
 <br>
 
-**Yes.** The camera is off from 1 to 3 seconds. The blimp recovers and touches the balloon at 5.3 seconds.
+The camera is off from 1 to 3 seconds. The blimp recovers and touches the balloon at 5.3 seconds.
 
 <img src="assets/blimp-blind.svg" width="100%" alt="Simulation replay. The camera is off from 1 to 3 seconds. The blimp recovers and hits the balloon at 5.3 seconds">
 
